@@ -1,3 +1,13 @@
-.test{
-    color: blue;
+body{
+    background-color: rgb(41, 39, 39);
+    margin: 0;
+}
+
+.logoheader{
+    height: 50px;
+    border-bottom: 2px solid rgb(49, 46, 46);
+}
+.image{
+    height: fit-content;
+    width: fit-content;
 }
